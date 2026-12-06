@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HOTEL KAKA श्री | Best Highway Dhaba & Family Restaurant</title>
+<meta name="description" content="HOTEL KAKA श्री — Bodwada Buzurg ka famous highway dhaba. Tasty vegetarian food, open garden seating, and warm hospitality. 4.7★ on Google. Visit us for the best thali, paratha, and chai.">
+<meta name="theme-color" content="#1a0f0a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --terracotta:#c45a2c; --terracotta-dark:#a3471f; --cream:#fdf8f0; --cream-warm:#f5ecd9;
+  --charcoal:#1a0f0a; --charcoal-soft:#2b1b12; --gold:#d4a843; --gold-soft:#f0e2b6;
+  --sage:#4a5d4e; --sage-light:#e8ede6; --muted:#7a6a5f; --line:#e6ddd2;
+  --card:#fffdf9; --r:24px; --shadow:0 12px 40px rgba(26,15,10,.08); --shadow-lg:0 30px 80px rgba(26,15,10,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{font-family:'Poppins','Noto Sans Devanagari',system-ui,sans-serif;color:var(--charcoal);background:var(--cream);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1200px,92%);margin-inline:auto}
+.hi{font-family:'Noto Sans Devanagari','Poppins',sans-serif}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 30px;border-radius:999px;font-weight:600;font-size:15px;border:0;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s;white-space:nowrap;letter-spacing:.3px}
+.btn:hover{transform:translateY(-3px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-primary{background:var(--terracotta);color:#fff;box-shadow:0 12px 28px rgba(196,90,44,.35)}
+.btn-primary:hover{background:var(--terracotta-dark);box-shadow:0 16px 36px rgba(196,90,44,.45)}
+.btn-gold{background:var(--gold);color:var(--charcoal);box-shadow:0 12px 28px rgba(212,168,67,.35)}
+.btn-gold:hover{background:#e0b95a}
+.btn-outline{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6)}
+.btn-outline:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.btn-dark-outline{background:transparent;color:var(--charcoal);border:2px solid var(--charcoal)}
+.btn-dark-outline:hover{background:var(--charcoal);color:#fff}
+.btn-sm{padding:11px 20px;font-size:13.5px}
+
+/* header */
+header{position:sticky;top:0;z-index:100;background:rgba(253,248,240,.92);backdrop-filter:saturate(1.8) blur(18px);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+header.scrolled{box-shadow:0 6px 30px rgba(26,15,10,.06)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:80px;gap:20px}
+.logo{display:flex;align-items:center;gap:14px;font-weight:800;letter-spacing:.2px}
+.logo-mark{width:52px;height:52px;border-radius:16px;background:linear-gradient(145deg,var(--terracotta),#e07a45);display:grid;place-items:center;color:#fff;font-family:'Playfair Display',serif;font-weight:800;font-size:26px;box-shadow:0 10px 22px rgba(196,90,44,.35);flex:none}
+.logo small{display:block;font-size:10.5px;font-weight:600;color:var(--muted);letter-spacing:2.5px;text-transform:uppercase;margin-top:-6px}
+.logo b{font-family:'Playfair Display',serif;font-size:21px;color:var(--charcoal);line-height:1.2}
+.logo .shri{color:var(--terracotta);font-size:14px;margin-left:2px}
+nav ul{display:flex;gap:34px;list-style:none;font-weight:500;font-size:14.5px;color:var(--muted)}
+nav a{position:relative;transition:color .2s}
+nav a::after{content:"";position:absolute;bottom:-6px;left:0;width:0;height:2px;background:var(--terracotta);transition:width .3s;border-radius:2px}
+nav a:hover{color:var(--charcoal)}
+nav a:hover::after{width:100%}
+.nav-cta{display:flex;gap:12px;align-items:center}
+.burger{display:none;width:46px;height:46px;border-radius:14px;border:1px solid var(--line);background:#fff;cursor:pointer;place-items:center}
+.burger span,.burger span::before,.burger span::after{display:block;width:20px;height:2px;background:var(--charcoal);border-radius:2px;position:relative;content:""}
+.burger span::before{position:absolute;top:-7px}.burger span::after{position:absolute;top:7px}
+
+/* hero */
+.hero{position:relative;min-height:92vh;display:flex;align-items:center;overflow:hidden;color:#fff}
+.hero-bg{position:absolute;inset:0;background:url('https://pix10.agoda.net/hotelImages/6602371/700215980/00bd1144f08d59d51c5b47bf17fc53e5.jpg?ce=3&s=414x232') center/cover no-repeat;transform:scale(1.05)}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(135deg,rgba(26,15,10,.82) 0%,rgba(26,15,10,.45) 50%,rgba(196,90,44,.35) 100%)}
+.hero-content{position:relative;z-index:2;padding:120px 0 140px;max-width:700px}
+.hero-badge{display:inline-flex;align-items:center;gap:10px;padding:9px 20px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);font-size:13.5px;font-weight:500;backdrop-filter:blur(8px);margin-bottom:28px}
+.hero-badge .stars{color:var(--gold);letter-spacing:2px;font-size:15px}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(40px,6.5vw,78px);line-height:1.08;font-weight:800;margin-bottom:22px;letter-spacing:-1px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--gold),#f5e3a8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{font-size:clamp(16px,1.8vw,20px);color:rgba(255,255,255,.85);max-width:540px;margin-bottom:36px;font-weight:300}
+.hero-btns{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:50px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:44px;padding-top:32px;border-top:1px solid rgba(255,255,255,.2)}
+.hero-stat b{display:block;font-family:'Playfair Display',serif;font-size:34px;font-weight:700;line-height:1.1}
+.hero-stat span{font-size:13px;color:rgba(255,255,255,.65);letter-spacing:.5px}
+.hero-scroll{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:8px;color:rgba(255,255,255,.6);font-size:11px;letter-spacing:2px;text-transform:uppercase}
+.hero-scroll .line{width:1px;height:40px;background:linear-gradient(to bottom,transparent,rgba(255,255,255,.6))}
+
+/* section base */
+section{padding:100px 0}
+.eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--terracotta);background:rgba(196,90,44,.1);padding:7px 16px;border-radius:999px;margin-bottom:14px}
+h2{font-family:'Playfair Display',serif;font-size:clamp(30px,4vw,48px);line-height:1.18;font-weight:800;color:var(--charcoal);margin-bottom:14px;letter-spacing:-.5px}
+.sub{color:var(--muted);max-width:620px;font-size:16.5px;line-height:1.75}
+.head{margin-bottom:56px}
+.center{text-align:center}
+.center .sub{margin-inline:auto}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.about-img{position:relative;border-radius:28px;overflow:hidden;box-shadow:var(--shadow-lg)}
+.about-img img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .8s}
+.about-img:hover img{transform:scale(1.04)}
+.about-img::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(26,15,10,.4),transparent 50%)}
+.about-badge{position:absolute;bottom:28px;left:28px;z-index:2;background:rgba(253,248,240,.95);backdrop-filter:blur(12px);padding:18px 22px;border-radius:18px;display:flex;align-items:center;gap:14px;box-shadow:var(--shadow)}
+.about-badge .icon{width:48px;height:48px;border-radius:14px;background:var(--terracotta);display:grid;place-items:center;font-size:22px}
+.about-badge b{display:block;font-size:15px;color:var(--charcoal)}
+.about-badge span{font-size:12.5px;color:var(--muted)}
+.about-text h2{margin-bottom:20px}
+.about-text p{color:var(--muted);margin-bottom:16px;font-size:15.5px}
+.about-features{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}
+.about-feat{display:flex;align-items:flex-start;gap:12px;padding:16px;background:var(--cream-warm);border-radius:16px;border:1px solid var(--line)}
+.about-feat .emoji{font-size:22px;line-height:1.2}
+.about-feat b{display:block;font-size:14px;color:var(--charcoal);margin-bottom:2px}
+.about-feat span{font-size:12.5px;color:var(--muted);line-height:1.5}
+
+/* menu */
+.menu-section{background:var(--charcoal);color:#fff;position:relative;overflow:hidden}
+.menu-section::before{content:"";position:absolute;top:-100px;right:-100px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(212,168,67,.12),transparent 70%)}
+.menu-section h2{color:#fff}
+.menu-section .sub{color:rgba(255,255,255,.6)}
+.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:8px}
+.menu-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:32px 28px;transition:.35s;backdrop-filter:blur(4px)}
+.menu-card:hover{background:rgba(255,255,255,.1);transform:translateY(-6px);border-color:rgba(212,168,67,.4)}
+.menu-card .emoji{font-size:36px;margin-bottom:18px;display:block}
+.menu-card h3{font-family:'Playfair Display',serif;font-size:21px;font-weight:700;color:#fff;margin-bottom:6px}
+.menu-card .hi-name{font-size:13.5px;color:var(--gold);margin-bottom:12px;font-weight:500}
+.menu-card p{font-size:14px;color:rgba(255,255,255,.55);line-height:1.6}
+.menu-footer{text-align:center;margin-top:48px}
+
+/* gallery */
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:16px}
+.gallery-item{position:relative;border-radius:20px;overflow:hidden;cursor:pointer;box-shadow:var(--shadow)}
+.gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+.gallery-item:hover img{transform:scale(1.08)}
+.gallery-item::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(26,15,10,.5),transparent 60%);opacity:0;transition:opacity .4s}
+.gallery-item:hover::after{opacity:1}
+.gallery-item .cap{position:absolute;bottom:16px;left:18px;z-index:2;color:#fff;font-size:13px;font-weight:500;opacity:0;transform:translateY(8px);transition:.4s}
+.gallery-item:hover .cap{opacity:1;transform:none}
+.gallery-item.tall{grid-row:span 2}
+.gallery-item.wide{grid-column:span 2}
+
+/* reviews */
+.reviews-section{background:var(--cream-warm)}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.review-card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:32px 28px;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:.3s}
+.review-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.review-stars{color:var(--gold);letter-spacing:3px;font-size:15px;margin-bottom:16px}
+.review-text{font-size:15px;color:var(--charcoal-soft);line-height:1.75;flex:1;font-style:italic;margin-bottom:20px}
+.review-author{display:flex;align-items:center;gap:12px}
+.review-avatar{width:44px;height:44px;border-radius:50%;background:var(--terracotta);color:#fff;display:grid;place-items:center;font-weight:700;font-size:16px;flex:none}
+.review-author b{display:block;font-size:14px;color:var(--charcoal)}
+.review-author span{font-size:12px;color:var(--muted)}
+
+/* visit */
+.visit-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:stretch}
+.visit-info{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:44px;box-shadow:var(--shadow);display:flex;flex-direction:column;justify-content:center}
+.visit-info h3{font-family:'Playfair Display',serif;font-size:26px;margin-bottom:24px;color:var(--charcoal)}
+.info-row{display:flex;gap:16px;padding:18px 0;border-bottom:1px dashed var(--line)}
+.info-row:last-of-type{border:0}
+.info-icon{width:48px;height:48px;border-radius:14px;background:var(--sage-light);display:grid;place-items:center;flex:none;font-size:20px}
+.info-row b{display:block;font-size:13px;color:var(--muted);font-weight:500;text-transform:uppercase;letter-spacing:.8px;margin-bottom:4px}
+.info-row span,.info-row a{font-weight:600;color:var(--charcoal);font-size:15.5px}
+.info-row a:hover{color:var(--terracotta)}
+.visit-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.map-wrap{border-radius:28px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);min-height:460px;background:#e8e0d6;position:relative}
+.map-wrap iframe{width:100%;height:100%;min-height:460px;border:0}
+
+/* cta */
+.cta-section{position:relative;overflow:hidden;padding:0 0 100px}
+.cta-box{position:relative;overflow:hidden;border-radius:36px;padding:80px 48px;text-align:center;color:#fff;background:linear-gradient(135deg,var(--terracotta) 0%,#a3471f 100%);box-shadow:var(--shadow-lg)}
+.cta-box::before{content:"";position:absolute;top:-50%;left:-20%;width:600px;height:600px;border-radius:50%;background:rgba(255,255,255,.05)}
+.cta-box::after{content:"";position:absolute;bottom:-40%;right:-10%;width:500px;height:500px;border-radius:50%;background:rgba(255,255,255,.04)}
+.cta-box h2{color:#fff;position:relative;z-index:1;max-width:700px;margin-inline:auto}
+.cta-box p{color:rgba(255,255,255,.85);max-width:560px;margin:0 auto 32px;position:relative;z-index:1;font-size:16.5px}
+.cta-btns{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;position:relative;z-index:1}
+
+/* developer */
+.dev-section{background:var(--charcoal-soft);color:#fff;padding:100px 0}
+.dev-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.dev-photo{position:relative;border-radius:28px;overflow:hidden;box-shadow:var(--shadow-lg);background:linear-gradient(160deg,var(--terracotta),#a3471f)}
+.dev-photo img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;mix-blend-mode:luminosity;opacity:.95}
+.dev-photo::after{content:"🏆 Developer";position:absolute;bottom:20px;left:20px;background:var(--gold);color:var(--charcoal);font-size:12.5px;font-weight:700;padding:8px 16px;border-radius:999px;box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.dev-content h2{color:#fff;font-size:clamp(26px,3vw,36px);margin-bottom:6px}
+.dev-role{font-size:14px;font-weight:600;color:var(--gold);margin-bottom:24px;letter-spacing:.5px}
+.dev-story p{color:rgba(255,255,255,.65);margin-bottom:16px;font-size:15.5px;line-height:1.75}
+.dev-story strong{color:#fff;font-weight:700}
+.dev-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.dev-links .btn-outline{border-color:rgba(255,255,255,.3)}
+.dev-links .btn-outline:hover{background:rgba(255,255,255,.1);border-color:#fff}
+
+/* footer */
+footer{background:var(--charcoal);color:rgba(255,255,255,.65);padding:60px 0 30px;font-size:14px}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:48px;margin-bottom:40px}
+.foot-brand b{font-family:'Playfair Display',serif;font-size:22px;color:#fff;display:block;margin-bottom:12px}
+.foot-brand .shri{color:var(--gold)}
+.foot-brand p{font-size:13.5px;line-height:1.7;max-width:320px}
+.foot-col h4{color:#fff;font-size:12px;font-weight:600;margin-bottom:18px;letter-spacing:.5px;text-transform:uppercase;color:var(--gold)}
+.foot-col ul{list-style:none}
+.foot-col li{margin-bottom:12px}
+.foot-col a{font-size:14px;transition:color .2s}
+.foot-col a:hover{color:var(--gold)}
+.foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);gap:12px;font-size:12.5px;color:rgba(255,255,255,.4)}
+.foot-bottom a{color:var(--gold);font-weight:500}
+.heart{color:#ff8a8a;display:inline-block;animation:beat 1.6s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}
+
+/* fab */
+.fab{position:fixed;right:20px;bottom:20px;z-index:90;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 14px 36px rgba(37,211,102,.5);transition:transform .2s}
+.fab:hover{transform:scale(1.1)}
+.fab svg{width:34px;height:34px;fill:#fff}
+.fab::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:ring 2.2s infinite}
+@keyframes ring{to{transform:scale(1.7);opacity:0}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+/* responsive */
+@media (max-width:1024px){
+  .about-grid{grid-template-columns:1fr;gap:48px}
+  .about-img{max-width:520px;margin-inline:auto}
+  .gallery-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:200px}
+  .gallery-item.tall{grid-row:span 1}
+  .gallery-item.wide{grid-column:span 1}
+  .reviews-grid{grid-template-columns:1fr 1fr}
+  .visit-grid{grid-template-columns:1fr}
+  .map-wrap{min-height:380px}
+  .map-wrap iframe{min-height:380px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .dev-grid{grid-template-columns:1fr;text-align:center}
+  .dev-photo{max-width:400px;margin-inline:auto}
+  .dev-links{justify-content:center}
+  nav{position:absolute;left:0;right:0;top:80px;background:var(--cream);border-bottom:1px solid var(--line);display:none;box-shadow:0 20px 40px rgba(26,15,10,.08)}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:12px 4%}
+  nav li a{display:block;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .burger{display:grid}
+  .nav-cta .btn-call span{display:none}
+}
+@media (max-width:768px){
+  .hero-stats{gap:28px}
+  .menu-grid{grid-template-columns:1fr 1fr}
+  .reviews-grid{grid-template-columns:1fr}
+  .visit-info{padding:30px}
+  .foot-grid{grid-template-columns:1fr;gap:32px}
+  .about-features{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  section{padding:72px 0}
+  .hero-content{padding:100px 0 100px}
+  .hero-btns .btn{flex:1;justify-content:center}
+  .hero-stats{gap:20px}
+  .hero-stat b{font-size:26px}
+  .menu-grid{grid-template-columns:1fr}
+  .gallery-grid{grid-template-columns:1fr;grid-auto-rows:240px}
+  .cta-box{padding:56px 24px}
+  .visit-actions .btn{flex:1;justify-content:center}
+  .about-badge{padding:14px 16px;bottom:16px;left:16px}
+}
+</style>
+</head>
+<body>
+
+<header id="header">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="Hotel Kaka Shri">
+      <span class="logo-mark">K</span>
+      <span><b>HOTEL KAKA <span class="shri">श्री</span></b><small>Family Restaurant · Dhaba</small></span>
+    </a>
+    <nav id="menu" aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#visit">Visit Us</a></li>
+        <li><a href="#developer">Developer</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-primary btn-sm" href="tel:+918878653445"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>88786 53445</span></a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="wrap hero-content">
+    <div class="hero-badge"><span class="stars">★★★★★</span> 4.7 · 153+ Google Reviews</div>
+    <h1>Swad jo yaad rahe, <br><em>HOTEL KAKA श्री</em> me.</h1>
+    <p class="lead hi">Bodwada Buzurg ka sabse pasandida highway dhaba. Ghar jaisa khana, khuli hawa, aur dil se hospitality — har safar mein ek naya swad.</p>
+    <div class="hero-btns">
+      <a class="btn btn-gold" href="#menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Menu Dekhein</a>
+      <a class="btn btn-outline" href="https://wa.me/918878653445?text=Namaste%20Hotel%20Kaka%20Shri%2C%20mujhe%20table%20book%20karni%20hai." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M20.5 3.5A11.8 11.8 0 0 0 1.9 17.8L0 24l6.4-1.7A11.8 11.8 0 0 0 24 12a11.7 11.7 0 0 0-3.5-8.5zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.8 1 1-3.7-.2-.4A9.8 9.8 0 1 1 12 21.8z"/></svg>WhatsApp par Book Karein</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><b>4.7★</b><span>Google Rating</span></div>
+      <div class="hero-stat"><b>153+</b><span>Happy Reviews</span></div>
+      <div class="hero-stat"><b>100%</b><span>Pure Veg</span></div>
+    </div>
+  </div>
+  <div class="hero-scroll"><span>Scroll</span><div class="line"></div></div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="about-img rv">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8XA_axczua0Szpq1-t17FfyZfr5uoi7lDeK0ca5Il3A&s=10" alt="Hotel Kaka Shri open garden seating">
+      <div class="about-badge">
+        <div class="icon">🌿</div>
+        <div><b>Open Garden Seating</b><span>Nature ke saath connect karein</span></div>
+      </div>
+    </div>
+    <div class="about-text rv">
+      <span class="eyebrow">Hamari Kahani</span>
+      <h2>Highway ka woh thikana, jahan har koi rukta hai.</h2>
+      <p class="hi">HOTEL KAKA श्री sirf ek dhaba nahi — yeh Bodwada Buzurg ke dil mein basi ek parampara hai. Sadiyon se, hum highway ke thake hue musafiron aur unke parivaron ko ghar jaisa khana aur apnapan dete aaye hain.</p>
+      <p>Hamari rasoi mein har masala taaza peesa jata hai, har roti haath se banti hai, aur har guest ka swagat ek parivar ke member ki tarah hota hai. Yahan ki khuli hawa, hare-bhare lawns, aur sadaiv muskurate staff — yahi hamari pehchaan hai.</p>
+      <div class="about-features">
+        <div class="about-feat"><span class="emoji">🍲</span><div><b>Ghar Jaisa Swad</b><span>Shudh desi ghee aur taaze masalon se bana khana.</span></div></div>
+        <div class="about-feat"><span class="emoji">🌳</span><div><b>Open Garden</b><span>Prakriti ke beech baithkar khane ka anand.</span></div></div>
+        <div class="about-feat"><span class="emoji">👨‍👩‍👧‍👦</span><div><b>Family Friendly</b><span>Bacchon aur bade sabke liye perfect jagah.</span></div></div>
+        <div class="about-feat"><span class="emoji">⚡</span><div><b>Fast Service</b><span>Highway par rukna, khana aur nikalna — sab jaldi.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu-section" id="menu">
+  <div class="wrap">
+    <div class="head center rv">
+      <span class="eyebrow" style="background:rgba(212,168,67,.15);color:var(--gold)">Hamara Menu</span>
+      <h2>Jo khaya, woh yaad rahe.</h2>
+      <p class="sub">Hamari sabse pasandida dishes — har ek mein desi ghee, taaze masale, aur pyaar ka swad.</p>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-card rv"><span class="emoji">🍛</span><h3>Special Veg Thali</h3><div class="hi-name">स्पेशल वेज थाली</div><p>Dal, sabzi, 4 roti, chawal, salad, papad aur mithai — ek poori daawat.</p></div>
+      <div class="menu-card rv"><span class="emoji">🫓</span><h3>Aloo Paratha</h3><div class="hi-name">आलू पराठा</div><p>Makhan aur dahi ke saath garam-garam, desi ghee mein sika hua.</p></div>
+      <div class="menu-card rv"><span class="emoji">🍜</span><h3>Kadhai Paneer</h3><div class="hi-name">कढ़ाई पनीर</div><p>Taaze paneer cubes, shimla mirch aur pyaz ke saath rich gravy mein.</p></div>
+      <div class="menu-card rv"><span class="emoji">☕</span><h3>Kadak Chai</h3><div class="hi-name">कड़क चाय</div><p>Highway ki asli chai — adrak, elaichi aur doodh ka perfect blend.</p></div>
+      <div class="menu-card rv"><span class="emoji">🍚</span><h3>Dal Tadka & Jeera Rice</h3><div class="hi-name">दाल तड़का और जीरा राइस</div><p>Ghee ka tadka, lehsun aur jeere ki khushbu ke saath.</p></div>
+      <div class="menu-card rv"><span class="emoji">🥗</span><h3>Fresh Salad & Raita</h3><div class="hi-name">सलाद और रायता</div><p>Mausami sabziyon ka taaza salad aur boondi raita.</p></div>
+    </div>
+    <div class="menu-footer"><a class="btn btn-gold" href="https://wa.me/918878653445?text=Namaste%2C%20mujhe%20full%20menu%20aur%20rates%20chahiye." target="_blank" rel="noopener">Full Menu WhatsApp par Poochhein</a></div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="head center rv">
+      <span class="eyebrow">Gallery</span>
+      <h2>Ek jhalak hamare dhaba ki.</h2>
+      <p class="sub">Khana, jagah, aur woh yaadgar pal — jo aap yahan bitayenge.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item tall rv"><img src="https://pix10.agoda.net/hotelImages/6602371/700215980/00bd1144f08d59d51c5b47bf17fc53e5.jpg?ce=3&s=414x232" alt="Hotel Kaka Shri exterior"><span class="cap">Dhaba ki shaam</span></div>
+      <div class="gallery-item rv"><img src="https://images.unsplash.com/photo-1626777553635-4a3a4b5c1c0e?q=80&w=800&auto=format&fit=crop" alt="Indian thali"><span class="cap">Special Thali</span></div>
+      <div class="gallery-item rv"><img src="https://images.unsplash.com/photo-1596797038530-2c107229654b?q=80&w=800&auto=format&fit=crop" alt="Paneer dish"><span class="cap">Kadhai Paneer</span></div>
+      <div class="gallery-item wide rv"><img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1200&auto=format&fit=crop" alt="Restaurant interior warm"><span class="cap">Baithak</span></div>
+      <div class="gallery-item rv"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?q=80&w=800&auto=format&fit=crop" alt="Samosa and chai"><span class="cap">Chai & Snacks</span></div>
+      <div class="gallery-item tall rv"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8XA_axczua0Szpq1-t17FfyZfr5uoi7lDeK0ca5Il3A&s=10" alt="Open garden seating"><span class="cap">Open Garden</span></div>
+      <div class="gallery-item rv"><img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?q=80&w=800&auto=format&fit=crop" alt="Dal tadka"><span class="cap">Dal Tadka</span></div>
+      <div class="gallery-item rv"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=800&auto=format&fit=crop" alt="Dining table setup"><span class="cap">Family Dining</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews-section" id="reviews">
+  <div class="wrap">
+    <div class="head center rv">
+      <span class="eyebrow">Guest Reviews</span>
+      <h2>Log kya kehte hain.</h2>
+      <p class="sub">Hamare guests ke asli shabd — unhi ki zubani.</p>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card rv"><div class="review-stars">★★★★★</div><p class="review-text">"Very good taste and people. Hospitality excellent."</p><div class="review-author"><div class="review-avatar">R</div><div><b>Raj A.</b><span>Google Review</span></div></div></div>
+      <div class="review-card rv"><div class="review-stars">★★★★★</div><p class="review-text">"Good experience... Tasty food. Open area available for seating like connect with nature. Owner and staff treat very well. Will visit once again."</p><div class="review-author"><div class="review-avatar">S</div><div><b>Shyam S.</b><span>Google Review</span></div></div></div>
+      <div class="review-card rv"><div class="review-stars">★★★★☆</div><p class="review-text">"Delicious food and great tea. Cost effective and amazing service — ambience can be improved but food, chai and service were so good it covered up to great extent."</p><div class="review-author"><div class="review-avatar">N</div><div><b>Nidhi S.</b><span>Google Review</span></div></div></div>
+      <div class="review-card rv"><div class="review-stars">★★★★★</div><p class="review-text">"Super place, nice food."</p><div class="review-author"><div class="review-avatar">A</div><div><b>Ashish T.</b><span>Google Review</span></div></div></div>
+      <div class="review-card rv"><div class="review-stars">★★★★★</div><p class="review-text">"Never had tastier food like Kaka Shree before. Must recommend to all."</p><div class="review-author"><div class="review-avatar">P</div><div><b>Pravin J.</b><span>Google Review</span></div></div></div>
+      <div class="review-card rv"><div class="review-stars">★★★★★</div><p class="review-text">"Good for coffee, better for breakfast and best for lunch. Roti, paratha with curd."</p><div class="review-author"><div class="review-avatar">M</div><div><b>Mukesh C.</b><span>Google Review</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section id="visit">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">Visit Us</span>
+      <h2>Aaiye, swad ka safar shuru karein.</h2>
+      <p class="sub">Highway par aapka intezaar hai — bas rukiye, aur ghar jaisa khana paaiye.</p>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-info rv">
+        <h3>Yahan milenge hum</h3>
+        <div class="info-row"><div class="info-icon">📍</div><div><b>Address</b><span>Bodwada Buzurg, Madhya Pradesh 454001</span></div></div>
+        <div class="info-row"><div class="info-icon">📞</div><div><b>Phone / WhatsApp</b><a href="tel:+918878653445">+91 88786 53445</a></div></div>
+        <div class="info-row"><div class="info-icon">🕒</div><div><b>Timings</b><span>Mon – Sun: 7:00 AM – 1:00 PM (Friday closed)</span></div></div>
+        <div class="info-row"><div class="info-icon">🌐</div><div><b>Google Rating</b><span>4.7★ · 153+ reviews</span></div></div>
+        <div class="visit-actions">
+          <a class="btn btn-primary" href="https://wa.me/918878653445" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M20.5 3.5A11.8 11.8 0 0 0 1.9 17.8L0 24l6.4-1.7A11.8 11.8 0 0 0 24 12a11.7 11.7 0 0 0-3.5-8.5zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.8 1 1-3.7-.2-.4A9.8 9.8 0 1 1 12 21.8z"/></svg>WhatsApp Karein</a>
+          <a class="btn btn-dark-outline" href="https://maps.google.com/?q=HOTEL+KAKA+SHRI+Bodwada+Buzurg" target="_blank" rel="noopener">Google Maps</a>
+        </div>
+      </div>
+      <div class="map-wrap rv">
+        <iframe title="Hotel Kaka Shri Location" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Hotel+Kaka+Shri+Bodwada+Buzurg+Madhya+Pradesh&z=15&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-section">
+  <div class="wrap">
+    <div class="cta-box rv">
+      <h2>Bhookh lagi hai? Bas rukiye, hum taiyaar hain.</h2>
+      <p class="hi">Aaj hi aaiye HOTEL KAKA श्री — ghar jaisa khana, apnapan, aur ek yaadgar safar.</p>
+      <div class="cta-btns">
+        <a class="btn btn-gold" href="tel:+918878653445">📞 Call: 88786 53445</a>
+        <a class="btn btn-outline" href="https://wa.me/918878653445?text=Namaste%2C%20mujhe%20table%20book%20karni%20hai." target="_blank" rel="noopener">WhatsApp par Book Karein</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- DEVELOPER -->
+<section class="dev-section" id="developer">
+  <div class="wrap">
+    <div class="head center rv">
+      <span class="eyebrow" style="background:rgba(212,168,67,.15);color:var(--gold)">Website ke Peeche</span>
+      <h2>Isko banane wala kaun hai?</h2>
+      <p class="sub">Ek developer jisne chhote Indian businesses ko online laane ka beeda uthaya hai.</p>
+    </div>
+    <div class="dev-grid rv">
+      <div class="dev-photo">
+        <img src="https://puffxhost.com/assets/nitin.jpg" alt="Nitin Mehta — Website Developer">
+      </div>
+      <div class="dev-content">
+        <h2>Nitin Mehta</h2>
+        <p class="dev-role">Website Developer · Puffx Host</p>
+        <div class="dev-story">
+          <p>Ye website <strong>Nitin Mehta</strong> ne banayi hai — ek self-taught developer jo believe karte hain ki <strong>har chhote business ko ek achhi website milni chahiye</strong>, chahe wo Bodwada ka dhaba ho ya kisi metro city ka startup.</p>
+          <p><strong>Kyun banayi?</strong> Nitin ne dekha ki bahut se local dukaandaar — jaise HOTEL KAKA श्री — ke paas products, brands aur customers sab kuch hai, lekin internet par unki koi pehchaan nahi. Log Google par unka naam search karte hain aur unhe sirf ek purani listing milti hai. Isi gap ko bharne ke liye ye website banayi gayi — <strong>fast, mobile-friendly, aur WhatsApp-first</strong> — taaki customer ek click me rate pooch sake aur dukaandaar ka business badh sake.</p>
+          <p>Nitin ka manna hai ki <strong>technology sirf badi companies ke liye nahi hai</strong>. Har chhote shehar ke business ko modern, professional aur affordable web presence ka haq hai — aur yahi soch Puffx Host aur is website ke peeche ka asli reason hai.</p>
+        </div>
+        <div class="dev-links">
+          <a class="btn btn-gold" href="https://wa.me/918878653445?text=Namaste%20Nitin%2C%20mujhe%20apni%20website%20banwani%20hai." target="_blank" rel="noopener">Apni website banwayein</a>
+          <a class="btn btn-outline" href="https://nitinmehta.puffxhost.com/" target="_blank" rel="noopener">Portfolio dekhein →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <b>HOTEL KAKA <span class="shri">श्री</span></b>
+        <p>Bodwada Buzurg ka famous highway dhaba — jahan har musafir ko ghar jaisa khana aur apnapan milta hai.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Quick Links</h4>
+        <ul><li><a href="#about">About Us</a></li><li><a href="#menu">Menu</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#visit">Visit Us</a></li><li><a href="#developer">Developer</a></li></ul>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <ul><li><a href="tel:+918878653445">+91 88786 53445</a></li><li>Bodwada Buzurg, M.P. 454001</li><li>Mon – Sun: 7 AM – 1 PM</li></ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 HOTEL KAKA श्री. All rights reserved.</span>
+      <span>Made with <span class="heart">♥</span> by <a href="https://nitinmehta.puffxhost.com/" target="_blank" rel="noopener">Nitin Mehta</a> · <a href="https://puffxhost.com/" target="_blank" rel="noopener">Puffx Host</a></span>
+    </div>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/918878653445?text=Namaste%20Hotel%20Kaka%20Shri%2C%20mujhe%20booking%20karni%20hai." target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M20.5 3.5A11.8 11.8 0 0 0 1.9 17.8L0 24l6.4-1.7A11.8 11.8 0 0 0 24 12a11.7 11.7 0 0 0-3.5-8.5zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.8 1 1-3.7-.2-.4A9.8 9.8 0 1 1 12 21.8zm5.4-7.3c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6a.7.7 0 0 0 0-.7c-.1-.1-.7-1.6-.9-2.2s-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.4 3.4 14.6 14.6 0 0 0 5.6 4.9c2.1.9 2.9 1 3.9.8a3.3 3.3 0 0 0 2.2-1.6 2.7 2.7 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.4z"/></svg>
+</a>
+
+<script>
+// header shadow on scroll
+var hd=document.getElementById('header');
+window.addEventListener('scroll',function(){hd.classList.toggle('scrolled',window.scrollY>20)});
+
+// mobile menu
+var b=document.getElementById('burger'),n=document.getElementById('menu');
+b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded',false)}});
+
+// scroll reveal
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)});
+</script>
+</body>
+</html>

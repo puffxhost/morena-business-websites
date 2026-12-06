@@ -16,6 +16,7 @@
 | Business | Website |
 | --- | --- |
 | **Madhu Agency** | [Open the live website](https://puffxhost.github.io/morena-business-websites/sites/madhu-agency/) |
+| **HOTEL KAKA श्री** | [Open the live website](https://puffxhost.github.io/morena-business-websites/sites/hotel-kaka-shri/) |
 
 ## Add another business
 
