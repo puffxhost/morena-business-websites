@@ -1,25 +1,28 @@
 # Morena Business Websites
 
-A reusable home for simple, mobile-friendly websites for Morena businesses. Each business gets a separate folder under `sites/` and a public URL.
+![Morena business websites — animated banner](assets/morena-motion.gif)
 
-## Madhu Agency — live demo
+Morena ke local businesses ke liye ek hi jagah par fast, mobile-friendly websites. Har business ka apna page aur share karne layak live link.
 
-**[Website abhi dekhein →](https://puffxhost.github.io/morena-business-websites/sites/madhu-agency/)**
+## Madhu Agency — live website
 
-[Open the GitHub repository](https://github.com/puffxhost/morena-business-websites).
+### [Madhu Agency ki website dekhein →](https://puffxhost.github.io/morena-business-websites/sites/madhu-agency/)
 
-## Add another business
-1. Create `sites/<business-slug>/index.html` (lowercase, hyphens; no spaces).
-2. Add a card linking to `sites/<business-slug>/` in the root `index.html`.
-3. Commit and push to `main`. GitHub Pages deploys the update automatically.
+Link kholkar page seedha dekha aur business ke saath share kiya ja sakta hai.
 
-Example URL: `https://<github-username>.github.io/<repository>/sites/<business-slug>/`
+## Naya business kaise add karein
 
-## Publish
-This repository uses GitHub Pages with the included Actions workflow. GitHub Pages source is set to **GitHub Actions**. After a successful workflow, the root page and all business pages are live.
+1. `sites/` ke andar business ke naam se folder banayein, jaise `sites/new-business/`.
+2. Us folder mein `index.html` rakhein.
+3. Root `index.html` mein us business ke page ka card/link add karein.
+4. `main` branch par update publish karein. GitHub Actions Pages ko deploy karega.
 
-## Source code visibility
-The live page is public. Browsers must receive its HTML, CSS and JavaScript to display it, so no static hosting can make the delivered page fully impossible to copy. This repository is public too; its source files can be viewed on GitHub.
+**Live URL format:** `https://puffxhost.github.io/morena-business-websites/sites/<business-slug>/`
 
-## Business info
-Pages may contain publicly visible contact information. Verify phone, hours, address, claims and permission to use the details before sharing each demo with a business. The supplied Madhu Agency page uses its provided business listing details; timings and ratings can change.
+## Hosting
+
+GitHub Pages is project ko host karta hai. Har successful deploy ke baad website public link par available hoti hai. Madhu Agency ka live page upar diya hai.
+
+## Source code
+
+Website dikhane ke liye browser ko HTML, CSS aur JavaScript bhejna padta hai. Isliye public static website ka code poori tarah copy-proof nahi ban sakta; public repo mein source bhi nazar aata hai. Sensitive keys, passwords ya private customer data website files mein kabhi na rakhein.
