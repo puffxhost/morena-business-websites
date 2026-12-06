@@ -1,17 +1,17 @@
 <div align="center">
-  <img src="assets/morena-motion.gif" alt="Morena local business websites" width="100%">
+  <img src="assets/morena-motion.gif" alt="Local business website directory" width="100%">
   <h1>Morena Business Websites</h1>
   <p><strong>Local businesses deserve a great place online.</strong><br>
-  Fast, mobile-friendly websites for businesses in Morena — each with its own shareable live page.</p>
+  A single directory for local businesses. Every business has its own mobile-friendly page and shareable live link.</p>
   <p>
-    <a href="https://puffxhost.github.io/morena-business-websites/sites/madhu-agency/"><img src="https://img.shields.io/badge/VIEW_MADHU_AGENCY_LIVE_DEMO-0B1830?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View Madhu Agency live demo"></a>
+    <a href="https://puffxhost.github.io/morena-business-websites/"><img src="https://img.shields.io/badge/EXPLORE_ALL_LIVE_WEBSITES-0B1830?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore all live business websites"></a>
   </p>
-  <sub>Now live: Madhu Agency · More Morena businesses can be added here</sub>
+  <sub>Browse the current business pages in the directory below</sub>
 </div>
 
 ---
 
-## Live business
+## All live businesses
 
 | Business | Website |
 | --- | --- |
