@@ -1,28 +1,47 @@
-# Morena Business Websites
+<div align="center">
+  <img src="assets/morena-motion.gif" alt="Morena local business websites" width="100%">
+  <h1>Morena Business Websites</h1>
+  <p><strong>Local businesses deserve a great place online.</strong><br>
+  Fast, mobile-friendly websites for businesses in Morena — each with its own shareable live page.</p>
+  <p>
+    <a href="https://puffxhost.github.io/morena-business-websites/sites/madhu-agency/"><img src="https://img.shields.io/badge/VIEW_MADHU_AGENCY_LIVE_DEMO-0B1830?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View Madhu Agency live demo"></a>
+  </p>
+  <sub>Now live: Madhu Agency · More Morena businesses can be added here</sub>
+</div>
 
-![Morena business websites — animated banner](assets/morena-motion.gif)
+---
 
-Morena ke local businesses ke liye ek hi jagah par fast, mobile-friendly websites. Har business ka apna page aur share karne layak live link.
+## Live business
 
-## Madhu Agency — live website
+| Business | Website |
+| --- | --- |
+| **Madhu Agency** | [Open the live website](https://puffxhost.github.io/morena-business-websites/sites/madhu-agency/) |
 
-### [Madhu Agency ki website dekhein →](https://puffxhost.github.io/morena-business-websites/sites/madhu-agency/)
+## Add another business
 
-Link kholkar page seedha dekha aur business ke saath share kiya ja sakta hai.
+Give each business its own folder inside `sites/`:
 
-## Naya business kaise add karein
+1. Create a lowercase, hyphenated folder, for example `sites/new-business/`.
+2. Add that business's `index.html` and its assets inside the folder.
+3. Add a card for the new page to the root `index.html`.
+4. Publish the changes to the `main` branch.
 
-1. `sites/` ke andar business ke naam se folder banayein, jaise `sites/new-business/`.
-2. Us folder mein `index.html` rakhein.
-3. Root `index.html` mein us business ke page ka card/link add karein.
-4. `main` branch par update publish karein. GitHub Actions Pages ko deploy karega.
+**Its public URL will be:**
 
-**Live URL format:** `https://puffxhost.github.io/morena-business-websites/sites/<business-slug>/`
+```text
+https://puffxhost.github.io/morena-business-websites/sites/<business-slug>/
+```
 
-## Hosting
+## Publishing
 
-GitHub Pages is project ko host karta hai. Har successful deploy ke baad website public link par available hoti hai. Madhu Agency ka live page upar diya hai.
+This project is hosted with GitHub Pages. A GitHub Actions workflow publishes the website after updates are pushed to `main`. Once the workflow succeeds, the business page is available at its public URL.
 
-## Source code
+## Built for
 
-Website dikhane ke liye browser ko HTML, CSS aur JavaScript bhejna padta hai. Isliye public static website ka code poori tarah copy-proof nahi ban sakta; public repo mein source bhi nazar aata hai. Sensitive keys, passwords ya private customer data website files mein kabhi na rakhein.
+- **A clear page for each business** — pages stay organized under `sites/`.
+- **Mobile-friendly sharing** — each business gets a direct link.
+- **Simple updates** — add a page, update the business directory, and publish.
+
+## Source and privacy
+
+The repository and website are public. Browsers need to receive a page's HTML, CSS and JavaScript to display it, so a public static site cannot be made completely copy-proof. Never put passwords, API keys, or private customer information in public website files.
